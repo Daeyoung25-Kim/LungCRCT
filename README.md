@@ -12,3 +12,6 @@ D. Kim, "LungCRCT: Causal Representation based Lung CT Processing for Lung Cance
 arxiv link: https://arxiv.org/abs/2601.18118
 
 Thank you!
+
+<sub></sub>
+- Intervention Analysis Algorithm based on LungCRCT (Visual Lung Cancer treatment simulation or Lung Cancer progression simulation with causal validity): [lungcrct_intervention_simulation file](https://github.com/Daeyoung25-Kim/LungCRCT/blob/main/lungcrct_intervention_simulation/README2.md)
